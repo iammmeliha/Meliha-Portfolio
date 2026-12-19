@@ -1,0 +1,145 @@
+
+/* =====================================
+   M. PORTFOLIO — AUDIO PAGE
+===================================== */
+
+.audio-page {
+    padding-bottom: 80px;
+}
+
+.audio-page .page-heading {
+    margin-bottom: 65px;
+}
+
+/* GALLERY */
+
+.audio-gallery {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* PROJECT CARD */
+
+.audio-project {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 28px;
+    padding: 32px 38px;
+    background: #f5e8e5;
+    border: 1px solid #ead5d2;
+    position: relative;
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.audio-project:hover {
+    background: #f1dfdc;
+    transform: translateY(-3px);
+}
+
+/* NUMBER */
+
+.audio-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #b17d87;
+    border-right: 1px solid #d9bfc0;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+}
+
+/* PROJECT DETAILS */
+
+.audio-details {
+    min-width: 0;
+}
+
+.audio-category {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #b17d87;
+    margin-bottom: 9px;
+    display: block;
+}
+
+.audio-details h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: #49343d;
+    margin: 0 0 8px;
+}
+
+.audio-details p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: #987b80;
+    margin: 0 0 22px;
+}
+
+/* AUDIO PLAYER */
+
+.audio-details audio {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 42px;
+    accent-color: #a96f7d;
+}
+
+/* SMALL FOOTNOTE */
+
+.audio-note {
+    text-align: center;
+    margin-top: 55px;
+    color: #a17e83;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .audio-page .page-heading {
+        margin-bottom: 40px;
+    }
+
+    .audio-gallery {
+        gap: 16px;
+    }
+
+    .audio-project {
+        grid-template-columns: 48px 1fr;
+        gap: 15px;
+        padding: 22px 17px;
+    }
+
+    .audio-number {
+        font-size: 29px;
+        min-height: 75px;
+    }
+
+    .audio-details h2 {
+        font-size: 21px;
+    }
+
+    .audio-details p {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .audio-details audio {
+        width: 100%;
+    }
+
+}

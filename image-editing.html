@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Editing | M. Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">M<span>.</span></a>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="image-editing.html">IMAGE</a>
+            <a href="video-editing.html">VIDEO</a>
+            <a href="audio-editing.html">AUDIO</a>
+            <a href="3d-graphics.html">3D ART</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+
+        <span class="edition">PORTFOLIO 2026</span>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="portfolio-page">
+
+        <section class="page-heading">
+
+            <p class="section-label">
+                01 — VISUAL ART & COMPOSITION
+            </p>
+
+            <h1>
+                Image <span>Editing.</span>
+            </h1>
+
+            <p>
+                Exploring visual transformations through
+                digital editing, composition and creativity.
+            </p>
+
+        </section>
+
+
+        <!-- BEFORE AND AFTER GALLERY -->
+
+        <section class="gallery">
+
+
+            <!-- PROJECT 01 -->
+
+            <article class="artwork">
+
+                <div class="comparison-container">
+
+                    <img
+                        class="comparison-after"
+                        src="assets/images/image-01-after.png"
+                        alt="Edited version of project one">
+
+                    <img
+                        class="comparison-before"
+                        src="assets/images/image-01-before.png"
+                        alt="Original version of project one">
+
+                    <span class="comparison-label before-label">
+                        BEFORE
+                    </span>
+
+                    <span class="comparison-label after-label">
+                        AFTER
+                    </span>
+
+                    <div class="comparison-divider"></div>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="50"
+                        class="comparison-range"
+                        aria-label="Compare first original and edited photograph"
+                        oninput="updateComparison(this)">
+
+                </div>
+
+                <div class="artwork-info">
+
+                    <h3>01 — Landscape Reconstruction</h3>
+
+                    <p>
+                        Photo Manipulation / Digital Reconstruction
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 02 -->
+
+            <article class="artwork">
+
+                <div class="comparison-container">
+
+                    <img
+                        class="comparison-after"
+                        src="assets/images/image-02-after.png"
+                        alt="Edited version of project two">
+
+                    <img
+                        class="comparison-before"
+                        src="assets/images/image-02-before.jpg"
+                        alt="Original version of project two">
+
+                    <span class="comparison-label before-label">
+                        BEFORE
+                    </span>
+
+                    <span class="comparison-label after-label">
+                        AFTER
+                    </span>
+
+                    <div class="comparison-divider"></div>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="50"
+                        class="comparison-range"
+                        aria-label="Compare second original and edited photograph"
+                        oninput="updateComparison(this)">
+
+                </div>
+
+                <div class="artwork-info">
+
+                    <h3>02 — Object Replacement</h3>
+
+                    <p>
+                        Photo Manipulation / Object Replacement
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- INFORMATION -->
+
+        <section class="intro">
+
+            <p class="section-label">
+                THE ART OF TRANSFORMATION
+            </p>
+
+            <h2>
+                Every image has
+                <span>a story behind it.</span>
+            </h2>
+
+            <p>
+                Explore the creative process behind each project.
+                Move the comparison slider to discover the
+                transformation from the original image
+                to the final composition.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <span>MY CREATIVE WORLD © 2026</span>
+
+        <a href="index.html">BACK TO HOME ↑</a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/gallery.js"></script>
+
+</body>
+
+</html>

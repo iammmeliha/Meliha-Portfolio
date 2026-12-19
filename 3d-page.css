@@ -1,0 +1,192 @@
+
+/* =================================
+   M. PORTFOLIO — 3D ART PAGE
+================================= */
+
+.three-page {
+    padding-bottom: 90px;
+}
+
+.three-page .page-heading {
+    margin-bottom: 45px;
+}
+
+.model-showcase {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+
+/* WINTER LUXURY SHOWCASE */
+
+.model-stage {
+    width: 85%;
+    max-width: 850px;
+    height: 690px;
+    position: relative;
+    margin: 0 auto;
+
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 5px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(255,255,255,0.95) 0%,
+            rgba(239,249,255,0.8) 30%,
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            #dcecf5,
+            #edf6fa 45%,
+            #c6dce9
+        );
+
+    box-shadow:
+        0 20px 55px rgba(111,151,175,0.13),
+        inset 0 0 50px rgba(255,255,255,0.5);
+}
+
+/* Decorative frame */
+
+.model-stage::before {
+    content: "WINTER COLLECTION  /  001";
+    position: absolute;
+    top: 22px;
+    left: 26px;
+    z-index: 2;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    color: #7796a8;
+}
+
+/* Decorative snowflake */
+
+.model-stage::after {
+    content: "✳";
+    position: absolute;
+    top: 17px;
+    right: 27px;
+    z-index: 2;
+
+    font-size: 23px;
+    font-weight: 200;
+    color: rgba(112,153,177,0.55);
+}
+
+/* Interactive model */
+
+.model-stage model-viewer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+
+    background: transparent;
+    --poster-color: transparent;
+}
+
+/* Bottom decorative detail */
+
+.model-stage {
+    outline: 1px solid rgba(166,195,211,0.2);
+    outline-offset: 7px;
+}
+
+@media (max-width: 700px) {
+    .model-stage {
+        width: 92%;
+        height: 400px;
+    }
+}
+
+
+.model-caption {
+    padding: 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    border-bottom: 1px solid #e5cccc;
+}
+
+.model-caption h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #49343d;
+    margin: 10px 0;
+}
+
+.model-caption p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: #987b80;
+    line-height: 1.8;
+}
+
+.model-number {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #b17d87;
+}
+
+.model-instructions {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #a17b84;
+    white-space: nowrap;
+}
+
+.model-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #a17b84;
+}
+
+@media (max-width: 700px) {
+
+    .model-stage {
+        height: 450px;
+    }
+
+    .model-caption {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .model-caption h2 {
+        font-size: 27px;
+    }
+
+    .model-instructions {
+        white-space: normal;
+    }
+
+}
+.model-stage model-viewer {
+    width: 100%;
+    height: 100%;
+    --poster-color: transparent;
+}
+
+.model-stage {
+    height: 420px !important;
+    overflow: hidden;
+}
+
+.model-stage model-viewer {
+    --progress-bar-color: #a9cce3;
+}

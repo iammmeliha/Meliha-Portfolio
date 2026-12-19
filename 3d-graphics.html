@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3D Art | M. Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="3d-page.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <!-- Interactive 3D viewer -->
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">M<span>.</span></a>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="image-editing.html">IMAGE</a>
+            <a href="video-editing.html">VIDEO</a>
+            <a href="audio-editing.html">AUDIO</a>
+            <a href="3d-graphics.html">3D ART</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+
+        <span class="edition">PORTFOLIO 2026</span>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="portfolio-page three-page">
+
+        <section class="page-heading">
+
+            <p class="section-label">
+                04 — THREE-DIMENSIONAL DESIGN
+            </p>
+
+            <h1>
+                3D <span>Art.</span>
+            </h1>
+
+            <p>
+                Exploring form, shape and digital
+                creativity through three-dimensional design.
+            </p>
+
+        </section>
+
+
+        <!-- INTERACTIVE MODEL -->
+
+        <section class="model-showcase">
+
+            <div class="model-stage">
+
+                <model-viewer
+                    src="assets/models/snowman.glb"
+
+                    alt="Interactive 3D snowman model"
+
+                    camera-controls
+                    touch-action="pan-y"
+
+                    auto-rotate
+                    auto-rotate-delay="2000"
+                    rotation-per-second="20deg"
+
+                    environment-image="neutral"
+                    exposure="1.2"
+                    shadow-intensity="1"
+                    shadow-softness="1"
+
+                    camera-orbit="0deg 75deg 6m"
+                    field-of-view="35deg"
+
+                    interaction-prompt="auto"
+                    loading="eager">
+
+                </model-viewer>
+
+            </div>
+
+
+            <!-- MODEL INFORMATION -->
+
+            <div class="model-caption">
+
+                <div>
+
+                    <span class="model-number">
+                        PROJECT 01 — 3D MODELING
+                    </span>
+
+                    <h2>Mr. Snowman</h2>
+
+                    <p>
+                        3D Modeling / Character Design / Blender
+                    </p>
+
+                </div>
+
+                <div class="model-instructions">
+                    DRAG TO ROTATE · SCROLL TO ZOOM
+                </div>
+
+            </div>
+
+
+            <div class="model-bottom">
+
+                <span>DESIGNED IN BLENDER</span>
+
+                <span>INTERACTIVE 3D EXPERIENCE</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <span>MY CREATIVE WORLD © 2026</span>
+
+        <a href="index.html">BACK TO HOME ↑</a>
+
+    </footer>
+
+
+</body>
+</html>
